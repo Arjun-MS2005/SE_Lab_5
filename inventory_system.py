@@ -1,29 +1,3 @@
-# Lab 5 - Static Code Analysis
-# ARVIND SRINATH K T PESU RR CSE STAFF
-# •
-# 11:32 AM
-# 100 points
-# Due Today
-# Refer attached Static Code Analysis handout
-
-# Deliverables:
-# A cleaned and updated version of inventory_system.py with at least four issues fixed
-# A filled-out table documenting the identified issues and how they were addressed
-# Answers to reflection questions provided in the lab.
-
-# Google Form Link - https://forms.gle/Y8PHueemHQngdsow8
-# inventory_system.py
-# Text
-# Lab_5_Static_code_analysis_Student_handout.docx
-# Microsoft Word
-# Lab 5 - Static Code Analysis
-# Google Forms
-# Class comments
-# Your work
-# Assigned
-# Work cannot be turned in after the due date
-# Private comments
-
 import json
 import logging
 from datetime import datetime
